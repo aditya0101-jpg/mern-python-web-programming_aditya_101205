@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sunbeam Registration Form</title>
+    <style>
+        .page-header {
+            display: inline-flex;
+            align-items: center;
+            gap: 16px;
+        }
+
+        .page-header img {
+            width: 72px;
+            height: auto;
+        }
+
+        .page-header h2 {
+            margin: 0;
+            color: #e1050d;
+        }
+
+        .header-text {
+            text-align: left;
+        }
+
+        .tagline-row {
+            display: flex;
+            gap: 8px;
+            margin-top: 4px;
+        }
+
+        .tagline-blue {
+            color: blue;
+        }
+
+        .tagline-orange {
+            color: orange;
+        }
+
+        .video-preview {
+            position: relative;
+            display: block;
+            width: 420px;
+            height: 260px;
+            overflow: hidden;
+            text-decoration: none;
+            background: #000;
+        }
+
+        .video-preview img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .video-preview .play-button {
+            position: absolute;
+            left: 50%;
+            top: 50%;
+            transform: translate(-50%, -50%);
+            display: grid;
+            place-items: center;
+            width: 68px;
+            height: 48px;
+            border-radius: 12px;
+            background: #f00;
+            color: #fff;
+            font-size: 28px;
+        }
+
+        .video-preview .watch-label {
+            position: absolute;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            padding: 8px;
+            background: rgba(0, 0, 0, 0.72);
+            color: #fff;
+            text-align: center;
+            font-family: Arial, sans-serif;
+            font-size: 14px;
+        }
+    </style>
+</head>
+<body>
+
+    <center>
+        <div class="page-header">
+            <!-- Sunbeam Logo -->
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQSRFwPlx4yUSn4g0NaJQn3ZhEfcaPLd6WSbkeaa6vNwA&s=10" alt="Sunbeam Logo">
+
+            <div class="header-text">
+                <!-- Title -->
+                <h2>Sunbeam Registration Form</h2>
+                <div class="tagline-row">
+                    <div class="tagline-blue">Exploring the ideas</div>
+                    <div class="tagline-orange">Searching new heights</div>
+                </div>
+            </div>
+        </div>
+
+        <form action="#" method="post">
+            <table cellpadding="6" cellspacing="4" border="0">
+                <tr>
+                    <!-- Left side: Embedded YouTube Video -->
+                    <td rowspan="7" valign="top">
+                        <a class="video-preview"
+                           href="https://www.youtube.com/watch?v=02q9aAVv1NI"
+                           target="_blank"
+                           rel="noopener noreferrer"
+                           title="Watch Sunbeam video on YouTube">
+                            <img src="https://i.ytimg.com/vi/02q9aAVv1NI/hqdefault.jpg"
+                                 alt="Sunbeam YouTube video preview">
+                            <span class="play-button">&#9654;</span>
+                            <span class="watch-label">Watch on YouTube</span>
+                        </a>
+                    </td>
+
+                    <!-- Right side: Form Fields -->
+                    <td align="left"><label for="name"><b>Name:</b></label></td>
+                    <td align="left">
+                        <input type="text" id="name" name="name" size="25" required>
+                    </td>
+                </tr>
+                <tr>
+                    <td align="left"><label for="dob"><b>BirthDate:</b></label></td>
+                    <td align="left">
+                        <input type="date" id="dob" name="dob" required>
+                    </td>
+                </tr>
+                <tr>
+                    <td align="left"><label for="email"><b>Email:</b></label></td>
+                    <td align="left">
+                        <input type="email" id="email" name="email" size="25" required>
+                    </td>
+                </tr>
+                <tr>
+                    <td align="left"><label for="password"><b>Password:</b></label></td>
+                    <td align="left">
+                        <input type="password" id="password" name="password" size="25" required>
+                    </td>
+                </tr>
+                <tr>
+                    <td align="left"><label for="course"><b>Course:</b></label></td>
+                    <td align="left">
+                        <select id="course" name="course" required>
+                            <option value="">-- Select Course --</option>
+                            <option value="python">Python Web Programming</option>
+                            <option value="dac">PG-DAC</option>
+                            <option value="dmc">PG-DMC</option>
+                            <option value="dbda">PG-DBDA</option>
+                        </select>
+                    </td>
+                </tr>
+                <tr>
+                    <td align="left" valign="top"><label for="address"><b>Address:</b></label></td>
+                    <td align="left">
+                        <textarea id="address" name="address" rows="3" cols="24" required></textarea>
+                    </td>
+                </tr>
+                <tr>
+                    <td colspan="2" align="center">
+                        <input type="submit" value="Register">
+                        <input type="reset" value="Clear">
+                    </td>
+                </tr>
+            </table>
+        </form>
+    </center>
+
+</body>
+</html>
