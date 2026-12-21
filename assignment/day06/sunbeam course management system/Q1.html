@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sunbeam Course Management System</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 24px;
+      line-height: 1.5;
+    }
+    nav a {
+      margin-right: 14px;
+      text-decoration: none;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 16px 0;
+    }
+    th, td {
+      border: 1px solid #ccc;
+      padding: 8px 12px;
+      text-align: left;
+    }
+    footer {
+      margin-top: 24px;
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1 id="main-heading">Sunbeam Course Management System</h1>
+    <h2 id="sub-heading">Available Courses</h2>
+    <nav id="nav-bar" aria-label="Primary Navigation">
+      <a href="#home">Home</a>
+      <a href="#courses">Courses</a>
+      <a href="#modules">Modules</a>
+      <a href="#faculty">Faculty</a>
+      <a href="#schedules">Schedules</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="courses">
+      <table id="course-table">
+        <thead>
+          <tr>
+            <th>Course ID</th>
+            <th>Course Name</th>
+            <th>Duration</th>
+            <th>Status</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr class="course">
+            <td>C101</td>
+            <td>PG-DAC</td>
+            <td>6 Months</td>
+            <td>Active</td>
+          </tr>
+          <tr class="course">
+            <td>C102</td>
+            <td>PG-DBDA</td>
+            <td>6 Months</td>
+            <td>Inactive</td>
+          </tr>
+          <tr class="course">
+            <td>C103</td>
+            <td>PG-DESD</td>
+            <td>6 Months</td>
+            <td>Active</td>
+          </tr>
+          <tr class="course">
+            <td>C104</td>
+            <td>Python Web Development</td>
+            <td>1 Month</td>
+            <td>Active</td>
+          </tr>
+          <tr class="course">
+            <td>C105</td>
+            <td>IoT</td>
+            <td>1 Month</td>
+            <td>Inactive</td>
+          </tr>
+        </tbody>
+      </table>
+      <button id="registration-link" href="#register">Course Registration</a>
+    </section>
+  </main>
+
+  <footer id="page-footer">
+    <p>Copyright &copy; Sunbeam Infotech</p>
+  </footer>
+
+  <script>
+    const mainHeading = document.getElementById("main-heading");
+    console.log(mainHeading);
+
+    const courseRows = document.getElementsByClassName("course");
+    console.log(courseRows);
+
+    const allRows = document.getElementsByTagName("tr");
+    console.log(allRows);
+
+    const mainHeadingQS = document.querySelector("#main-heading");
+    const firstCourseRow = document.querySelector(".course");
+    const courseTable = document.querySelector("table");
+
+    console.log(mainHeadingQS);
+    console.log(firstCourseRow);
+    console.log(courseTable);
+
+    mainHeading.innerText = "Sunbeam Academic Management System";
+
+    const subHeading = document.getElementById("sub-heading");
+    subHeading.innerHTML = "<b>Available Courses at Sunbeam Infotech</b>";
+  </script>
+</body>
+</html>

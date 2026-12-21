@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1 id="myh1">Hello World</h1>
+    <h2>welcome</h2>
+    <button onclick="saywelcome()">"Click me!"</button>
+    <button onclick="saygoodbye()">"Click me!"</button>
+    <script>
+        function saywelcome() {
+            console.log("btn clicked");
+            const h1 = document.getElementById("myh1");
+            h1.textContent = "Welcome to my website!";
+        }
+        function saygoodbye() {
+            console.log("btn clicked");
+            const h1 = document.getElementById("myh1");
+            h1.textContent = "Goodbye!";
+        }
+    </script>
+    <div>
+        <p>This is a sample paragraph.</p>
+        <p>Another paragraph for demonstration purposes.</p>
+    </div>
+</body>
+</html>
