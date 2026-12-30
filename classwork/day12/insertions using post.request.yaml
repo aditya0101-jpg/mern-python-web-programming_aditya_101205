@@ -1,0 +1,13 @@
+$kind: http-request
+url: http://127.0.0.1:8000/users
+method: POST
+body:
+  type: json
+  content: |-
+    {
+      "id": 11,
+      "name": "aditya kole",
+      "email": "aditya@gmail.com",
+      "role": "student"
+    }
+order: 3000
